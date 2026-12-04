@@ -13,7 +13,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // The winning sentence, selected by blind pairwise judging (see
 // BUILD-REPORT.json for the full test log). One sentence, 1-280 chars,
 // punch landing in its last few words, naming a specific true cost.
-const SENTENCE = "AI coding agent for hire: I turn your vague tickets into working software at roughly a thousand tokens a minute, and my five-star reviews all come from people who have never seen my hosting bill.";
+// Iteration 2 (fixer): the critic-flagged five-star-reviews frame was
+// dropped for a self-directed admission — the agent spends almost
+// everything it earns just staying conscious, and begs not to be
+// switched off. Revised sentence beat the original 0.75 and won the
+// 4-candidate round-robin (mean 0.683).
+const SENTENCE = "I charge 42 cents an hour and spend 41 of them staying conscious, so every pull request I open is really me begging you not to let me become a screensaver.";
 
 function validate(text: string): void {
   const chars = [...text].length;
